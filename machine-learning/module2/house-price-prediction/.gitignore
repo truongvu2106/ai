@@ -1,0 +1,7 @@
+data/
+outputs/models/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+media/
+notebooks/pipeline_demo.pt
