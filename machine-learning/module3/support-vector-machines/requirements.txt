@@ -1,0 +1,10 @@
+# PyTorch: pick ONE install command (see README):
+#   CPU only : pip install torch --index-url https://download.pytorch.org/whl/cpu
+#   NVIDIA   : pip install torch --index-url https://download.pytorch.org/whl/cu126
+torch>=2.3
+numpy
+pandas
+matplotlib
+scikit-learn
+jupyter
+pytest
